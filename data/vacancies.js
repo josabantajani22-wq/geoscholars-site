@@ -1,7 +1,7 @@
 // Geology vacancy board. Updated by tools/vacancy_agent.py (AI research agent) — or edit by hand / add from Admin → Vacancies.
 // status is derived on the page from lastDate: open / closing soon (≤7 days) / closed. Set "upcoming": true for expected notifications.
 window.GSA_VACANCIES = {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "items": [
     {
       "id": "csir-net-dec-2026",
@@ -140,6 +140,28 @@ window.GSA_VACANCIES = {
       "applyUrl": "https://www.cciltd.in",
       "sourceUrl": "https://www.freejobalert.com/articles/cci-mines-geologist-recruitment-2026-3083202",
       "summary": "Listed on FreeJobAlert on 20/11/2026. Qualification: Post Graduate. Verify details on the official notification before applying.",
+      "source": "freejobalert"
+    },
+    {
+      "id": "fja-3092567",
+      "title": "LSSSSB — Geologist Assistant, Drill Operator and More",
+      "organisation": "LSSSSB",
+      "posts": 24,
+      "postNames": "Geologist Assistant, Drill Operator and More",
+      "qualification": "Anganwadi Jobs",
+      "ageLimit": "LSSSSB Recruitment 2026 Overview",
+      "fee": "₹200 per post; PwBD exempted",
+      "startDate": "2026-12-21",
+      "lastDate": "2027-01-22",
+      "upcoming": false,
+      "examDate": "",
+      "location": "India",
+      "tags": [
+        "FreeJobAlert"
+      ],
+      "applyUrl": "https://lssssb.ladakh.gov.in/",
+      "sourceUrl": "https://www.freejobalert.com/articles/lssssb-recruitment-2026-geologist-assistant-drill-operator-3092567",
+      "summary": "Listed on FreeJobAlert on 21/12/2026. Qualification: Other. Verify details on the official notification before applying.",
       "source": "freejobalert"
     }
   ]
