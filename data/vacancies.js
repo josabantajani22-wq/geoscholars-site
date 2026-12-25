@@ -1,7 +1,7 @@
 // Geology vacancy board. Updated by tools/vacancy_agent.py (AI research agent) — or edit by hand / add from Admin → Vacancies.
 // status is derived on the page from lastDate: open / closing soon (≤7 days) / closed. Set "upcoming": true for expected notifications.
 window.GSA_VACANCIES = {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "items": [
     {
       "id": "csir-net-dec-2026",
@@ -140,6 +140,28 @@ window.GSA_VACANCIES = {
       "applyUrl": "https://www.cciltd.in",
       "sourceUrl": "https://www.freejobalert.com/articles/cci-mines-geologist-recruitment-2026-3083202",
       "summary": "Listed on FreeJobAlert on 20/11/2026. Qualification: Post Graduate. Verify details on the official notification before applying.",
+      "source": "freejobalert"
+    },
+    {
+      "id": "fja-3094204",
+      "title": "WMD Uttarakhand — Consultant, Hydro-Geologist and More",
+      "organisation": "WMD Uttarakhand",
+      "posts": 5,
+      "postNames": "Consultant, Hydro-Geologist and More",
+      "qualification": "Anganwadi Jobs",
+      "ageLimit": "",
+      "fee": "Place:",
+      "startDate": "2026-12-25",
+      "lastDate": "2027-01-08",
+      "upcoming": false,
+      "examDate": "",
+      "location": "India",
+      "tags": [
+        "FreeJobAlert"
+      ],
+      "applyUrl": "https://www.wmduk.gov.in",
+      "sourceUrl": "https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204",
+      "summary": "Listed on FreeJobAlert on 25/12/2026. Qualification: Graduate. Verify details on the official notification before applying.",
       "source": "freejobalert"
     },
     {
